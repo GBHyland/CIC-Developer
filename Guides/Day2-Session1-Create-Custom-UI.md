@@ -91,12 +91,12 @@ This portion will show you how to create a custom UI within your application, do
 > If your application is still running, stop it before this step by pressing CTRL+C / Q+ENTER in the Terminal window.
 
 ### Creating a Plugin and a Page
-**Summary:** 
-A Plugin is first necessary in order to create a Page, so don't skip step 1. A Page loads into the main content window of the UI. This guide will show you how to create and customize your own page and add a button for navigation.
+**Summary:**  
+A Plugin serves as the foundation for creating a custom Page, so completing Step 1 is essential. A Page is displayed within the main content area of the Automate UI. This guide walks you through creating a Plugin, building and customizing your own Page, and adding a navigation button that allows users to access it.
 
 For the next few commands, open a Terminal window at the root directory of the downloaded source code (if not already open from the previous section).
 
-1. **Install Speedy Web Compiler Helpers:** Execute the following command in terminal:  
+1. **Install Speedy Web Compiler Helpers:** SWC is used by Nx to compile and execute TypeScript and JavaScript. Execute the following command in terminal:  
 ```
 npm install @swc/helpers
 ```
