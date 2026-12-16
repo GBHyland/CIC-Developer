@@ -93,21 +93,30 @@ This portion will show you how to create a custom UI within your application, do
 ### Creating a Plugin and a Page
 **Summary:** 
 A Plugin is first necessary in order to create a Page, so don't skip step 1. A Page loads into the main content window of the UI. This guide will show you how to create and customize your own page and add a button for navigation.
-1. **Creating a Plugin:** Open a Terminal window at the root directory of the downloaded source code (if not already open from the previous section). Paste and execute the command below to create a plugin for your page:
-**NOTE: I titled my plugin "ninesi". Replace the text "ninesi" in this command line with the title you want to use. This will not be the formal name of your page, just the behind-the-scenes name for your plugin. For simplicity, feel free to use my plugin and page names unless you prefer your own names.** 
+
+For the next few commands, open a Terminal window at the root directory of the downloaded source code (if not already open from the previous section).
+
+1. **Install Speedy Web Compiler Helpers:** Execute the following command in terminal:  
+```
+npm install @swc/helpers
+```
+2. **Creating a Plugin:**  Execute the following command in terminal to create a plugin for your page:  
 ```
 npx nx generate @hyland/extend:plugin --name ninesi --author "Greg Bousley" --addTranslations true
 ```
    - You should receive a logged response that files were created and updated.
    - The Plugin created will not have any noticeable functionality, but will add configuration to the correct files to support the page you'll create in step 2. 
-2. **Create a Page** Execute the following command in order to create a page with button added to the left pane to navigate to your page:  
-**NOTE: You must replace the text "ninesi" in this code with the same plugin name you used in step 1 (if you used your own plugin name) **AND** replace the text "nine-si" with the formal name of the page you want to create (if you're using your own page name). Also, do not use any spaces or numbers when creating a page name as it does not work with the generator (The actual formal name that is displayed on buttons / pages can be edited later).**
+3. In some cases, generating a plugin will UPDATE the package.json file and will update dependencies. Re-run the command below to install new dependencies:
+```
+npm i
+```
+4. **Create a Page** Execute the following command in order to create a page with button added to the left pane to navigate to your page:  
 ```
 npx nx generate @hyland/extend:page --pluginName ninesi --pageName nine-si
 ```
    - You should receive a logged response that files were created and updated.
    > Go <a href="supporting-information/plugin-page.md" target="_blank">HERE</a> for an explanation for Pugins and Pages in this context.
-3. Run the build command in order to test that your plugin page is working. You should see a new button at the bottom of the left hand navigation pane with the name of the page you specified. Click the button and you'll see a generic message in the main content pane that the plugin is working.
+5. Run the build command in order to test that your plugin page is working. You should see a new button at the bottom of the left hand navigation pane with the name of the page you specified. Click the button and you'll see a generic message in the main content pane that the plugin is working.
 ```
 npm start workspace-hxp
 ```
