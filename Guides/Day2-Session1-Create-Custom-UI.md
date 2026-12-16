@@ -82,13 +82,13 @@ This portion will show you how to create a custom UI within your application, do
     - Once building the UI is complete it should launch automatically in a browser window, but in case it does not you can view the UI manually by opening your browser and navigating to this address: ```http://localhost:4200/```  
 
 14. Your Custom UI should launch in the web browser and will look like the default UI. Some things to note:
-    - Your local UI will be running in your localhost. Remember to STOP the local UI whenever you are done testing it (and before proceeding to the next section). You can stop the local environment from running by pressing CTRL+C in the terminal window.
+    - Your local UI will be running in your localhost. Remember to STOP the local UI whenever you are done testing it (and before proceeding to the next section). You can stop the local environment from running by pressing CTRL+C / Q+ENTER in the terminal window.
     - Being an asynchronous Angular environment, most changes can be made to the files while the UI is running. Editing and saving a file will automatically update/refresh the UI.
 
 ---
 
 > [!NOTE]
-> If your application is still running, stop it before this step by pressing CTRL+C in the Terminal window.
+> If your application is still running, stop it before this step by pressing CTRL+C / Q+ENTER in the Terminal window.
 
 ### Creating a Plugin and a Page
 **Summary:** 
