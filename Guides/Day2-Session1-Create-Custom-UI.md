@@ -381,20 +381,6 @@ import { Router } from '@angular/router';
 - Once the page updates, selecting your page button should now load your html page within the content pane showing the 9 Second Insurance claims portal site (or whatever HTML code you used)
 - You should also ensure that the 'Start a Claim' button launches the claim start page showing the correct process to start.
 
---- 
-
-### Update the Process URL
-1. Open the ```nine-si-component.html``` file and change the following code in **BOTH** places found within the file:
-From:
-```
-http://localhost:4200/#/start-process-cloud?process=claim-process
-```
-To:
-```
-./#/start-process-cloud?process=claim-process
-```
-> [!NOTE]
-> We're updating our process url to exclude `http://localhost:4200`, since when this app runs in the cloud it will not port through `localhost:4200`.
 
 ---  
 
