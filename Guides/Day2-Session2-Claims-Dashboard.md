@@ -1972,6 +1972,10 @@ This allows the dashboard UI to respond to repository data rather than requiring
 ---
 
 # Update the Header Component
+**NOTE:** The IdentityUserService relies on the following package in _package.json_. If this entry is missing, add to package.json and re-run ```npm i```.  
+```
+"@alfresco/adf-process-services-cloud": "10.2.0-48546391973",
+```
 
 1. Navigate to the directory: `libs/shared-hxp/ui/src/lib/components/header/`
 2. Open the `header.component.ts` file
